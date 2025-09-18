@@ -78,7 +78,7 @@ const PaquetesMobile = () => {
                                                     <div className="flex items-center justify-center mb-4">
                                                         <div className="w-16 h-16 flex items-center justify-center">
                                                             <img
-                                                                src={new URL(`../assets/images/${paquete.imagen}`, import.meta.url).href}
+                                                                src={new URL(`../../assets/images/${paquete.imagen}`, import.meta.url).href}
                                                                 alt={paquete.titulo}
                                                                 className="w-full h-full object-contain"
                                                             />
