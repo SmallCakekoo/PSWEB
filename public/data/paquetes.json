@@ -5,7 +5,7 @@
         "subtitulo": "Adaptada a tus necesidades",
         "duracion": "45 - 50 minutos",
         "modalidad": "Presencial/Virtual",
-        "precio": "$70.000 COP",
+        "precio": "Desde $70.000 COP",
         "imagen": "PaquetePersonalizada.svg",
         "descripcion": [
             "Una **sesión única** diseñada especialmente para ti, donde exploraremos juntos el motivo de tu consulta, recopilaremos información clave y construiremos una visión general de tu situación para diseñar un **plan terapéutico a tu medida**.",
@@ -17,7 +17,7 @@
         "titulo": "Paquete Mensual",
         "subtitulo": "Seguimiento continuo",
         "duracion": "4 ss. de 45 - 50 minutos",
-        "modalidad": "Presencial/Virtual",
+        "modalidad": "Virtual",
         "precio": "$250.000 COP",
         "imagen": "PaqueteMensual.svg",
         "descripcion": [
@@ -30,7 +30,7 @@
         "titulo": "Paquete Trimestral",
         "subtitulo": "Trabajo profundo",
         "duracion": "10ss. de 45 - 50 minutos",
-        "modalidad": "Presencial/Virtual",
+        "modalidad": "Virtual",
         "precio": "$600.000 COP",
         "imagen": "PaqueteTrimestral.svg",
         "descripcion": [
