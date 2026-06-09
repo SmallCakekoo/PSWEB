@@ -46,7 +46,7 @@ const PaquetesMobile = () => {
                         Explora los planes disponibles y elige el que mejor se adapte a ti. ¡Hablemos en persona para concretarlo!
                     </p>
                     <p className="text-sm text-gray-500">
-                        Las sesiones virtuales pueden realizarse por videollamada o Google Meet.
+                        Las sesiones virtuales pueden realizarse por Google Meet.
                     </p>
                 </div>
 
